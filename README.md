@@ -38,7 +38,7 @@
 ## Installation
 
 ```bash
-pip install agent-zk-trace-verifier
+pip install "git+https://github.com/devsoniclk/agent-zk-trace-verifier.git"
 ```
 
 For development:
